@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pevlix – Website Development Company</title>
+<meta name="claude:search" content="Marketing website for Pevlix, a website development company in Agra, India. Visitors browse services, the build process, testimonials and FAQs, then send a project enquiry. Dark neon design with magenta-to-cyan gradients, like an agency landing page.">
+<meta name="description" content="Pevlix builds fast, scalable, conversion-focused websites. Build, Grow, Scale.">
+<meta property="og:title" content="Pevlix – Website Development Company">
+<meta property="og:description" content="Fast, scalable, conversion-focused websites that grow your business.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#05050A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF2BD6'/%3E%3Cstop offset='.55' stop-color='%237B2FF7'/%3E%3Cstop offset='1' stop-color='%2300E5FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2305050A'/%3E%3Cpath d='M16 14h22c9 0 14 5 14 12s-5 12-14 12H28v14H16z' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05050A;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.1);--tx:#fff;--mut:#b4b4c8;--pk:#FF2BD6;--pu:#7B2FF7;--bl:#2F5BFF;--cy:#00E5FF;--or:#FF9A3C;--g:linear-gradient(90deg,#FF2BD6,#7B2FF7,#2F5BFF,#00E5FF);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#05050A}}
+:root[data-theme="dark"]{--bg:#05050A}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(5,5,10,.85);z-index:60}
+h1,h2,h3,.logo{font-family:Poppins,Outfit,Montserrat,system-ui,sans-serif;margin:0;line-height:1.12}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.blob{position:fixed;z-index:-1;width:520px;height:520px;border-radius:50%;filter:blur(110px);opacity:.38;pointer-events:none;will-change:transform}
+.b1{top:-200px;left:-180px;background:radial-gradient(circle,var(--pk),var(--pu))}
+.b2{bottom:-220px;right:-180px;background:radial-gradient(circle,var(--bl),var(--cy))}
+.b3{top:55%;right:-260px;background:radial-gradient(circle,var(--pu),transparent);opacity:.25}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(5,5,10,.65);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.5rem}
+.logo svg{width:38px;height:38px}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:var(--mut);font-size:.95rem;transition:color .2s}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border:0;border-radius:999px;background:var(--g);color:#fff;font:600 .98rem Poppins,sans-serif;cursor:pointer;box-shadow:0 0 28px rgba(123,47,247,.45);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 42px rgba(255,43,214,.55)}
+.btn.sm{padding:10px 20px;font-size:.88rem}
+.links a.btn{color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;color:#fff;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:#fff;margin:4px auto;transition:.25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.hero{padding:90px 0 70px;position:relative}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+h1{font-size:clamp(2.4rem,5.6vw,4.4rem);font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--mut);font-size:1.12rem;max-width:520px;margin:22px 0 32px}
+.pill{display:inline-flex;gap:18px;align-items:center;margin-top:34px;padding:11px 26px;border-radius:999px;border:1.5px solid transparent;background:linear-gradient(#07070d,#07070d) padding-box,linear-gradient(90deg,#FF2BD6,#7B2FF7,#2F5BFF) border-box;font-weight:500}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--pk)}
+.pill i+span+i{background:var(--bl)}
+.art{position:relative;height:380px;display:grid;place-items:center}
+.art svg.mark{width:min(320px,80%);filter:drop-shadow(0 0 40px rgba(123,47,247,.7));animation:fl 6s ease-in-out infinite}
+.px{position:absolute;width:20px;height:20px;border-radius:3px;animation:fl 5s ease-in-out infinite}
+.cur{position:absolute;right:12%;bottom:14%;width:64px;filter:drop-shadow(0 0 16px var(--cy));animation:cur 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-16px)}}
+@keyframes cur{0%,100%{transform:translate(0,0)}50%{transform:translate(-34px,-26px) rotate(-6deg)}}
+section{padding:84px 0}
+.hd{max-width:640px;margin-bottom:46px}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;letter-spacing:-.015em}
+.hd p{color:var(--mut);margin:14px 0 0}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{padding:28px;border-radius:20px;border:1px solid transparent;background:linear-gradient(#0b0b14,#0b0b14) padding-box,linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.03)) border-box;backdrop-filter:blur(10px);transition:transform .3s,box-shadow .3s,background .3s}
+.card:hover{transform:translateY(-5px);background:linear-gradient(#0b0b14,#0b0b14) padding-box,var(--g) border-box;box-shadow:0 0 36px rgba(123,47,247,.35)}
+.ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;background:linear-gradient(135deg,rgba(255,43,214,.2),rgba(47,91,255,.2));border:1px solid var(--line)}
+.ic svg{width:24px;height:24px;stroke:var(--cy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.18rem;margin-bottom:8px}
+.card p{margin:0;color:var(--mut);font-size:.96rem}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;position:relative;counter-reset:s}
+.tl::before{content:"";position:absolute;top:26px;left:5%;right:5%;height:2px;background:var(--g);opacity:.6}
+.st{position:relative;text-align:center;counter-increment:s}
+.st::before{content:counter(s);display:grid;place-items:center;width:54px;height:54px;margin:0 auto 16px;border-radius:50%;background:#07070d;border:2px solid var(--pu);font:700 1.1rem Poppins,sans-serif;box-shadow:0 0 22px rgba(123,47,247,.6);position:relative}
+.st h3{font-size:1.1rem}.st p{margin:6px 0 0;color:var(--mut);font-size:.92rem}
+.car{position:relative;max-width:760px;margin:0 auto;overflow:hidden}
+.trk{display:flex;transition:transform .5s ease}
+.slide{min-width:100%;padding:6px}
+.tc{padding:34px;text-align:center}
+.av{width:68px;height:68px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font:700 1.4rem Poppins,sans-serif;background:var(--g);box-shadow:0 0 24px rgba(123,47,247,.5)}
+.stars{color:var(--or);letter-spacing:3px;margin-bottom:12px}
+.tc blockquote{margin:0 0 16px;font-size:1.08rem}
+.tc b{display:block;font-family:Poppins,sans-serif}.tc small{color:var(--mut)}
+.cc{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:20px}
+.cc button{background:none;border:1px solid var(--line);color:#fff;width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+.cc button:hover{border-color:var(--pk)}
+.dots{display:flex;gap:8px}.dots button{width:10px;height:10px;padding:0;border:0;background:var(--line)}
+.cc .dots button{border-radius:50%}
+.dots button[aria-current=true]{background:var(--pk);box-shadow:0 0 10px var(--pk)}
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+details{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0 24px;transition:border-color .3s,box-shadow .3s}
+details[open]{border-color:var(--pu);box-shadow:0 0 28px rgba(123,47,247,.25)}
+summary{cursor:pointer;list-style:none;padding:20px 0;font:600 1.04rem Poppins,sans-serif;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cy);font-size:1.4rem;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 20px;color:var(--mut)}
+.cta{text-align:center;padding:64px 28px;border-radius:28px;border:1.5px solid transparent;background:linear-gradient(135deg,#120a24,#07101f) padding-box,var(--g) border-box;box-shadow:0 0 60px rgba(123,47,247,.3)}
+.cta p{color:var(--mut);margin:14px auto 28px;max-width:520px}
+.cg{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px}
+.ci{display:grid;gap:16px;align-content:start}
+.row{display:flex;gap:14px;align-items:center;padding:18px;border-radius:16px;border:1px solid var(--line);background:var(--card);transition:border-color .2s}
+a.row:hover{border-color:var(--cy)}
+.row .ic{margin:0;flex:none}
+.row small{color:var(--mut);display:block}
+.wa{background:#25D366;box-shadow:0 0 28px rgba(37,211,102,.4)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:30px}
+.f{display:flex;flex-direction:column;gap:6px}.f.w{grid-column:1/-1}
+label{font-size:.88rem;font-weight:500}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#0a0a12;color:#fff;font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pk);box-shadow:0 0 0 3px rgba(255,43,214,.2)}
+textarea{min-height:120px;resize:vertical}
+.err{color:#ff6b8b;font-size:.8rem;min-height:1em}
+input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{border-color:#ff6b8b}
+.ok{grid-column:1/-1;padding:14px;border-radius:12px;background:rgba(0,229,255,.1);border:1px solid var(--cy);display:none}
+footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:30px}
+.fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer p{color:var(--mut);max-width:340px;font-size:.93rem}
+footer nav{display:flex;gap:22px;flex-wrap:wrap;color:var(--mut);align-content:flex-start}
+footer nav a:hover{color:#fff}
+.cp{margin-top:34px;color:var(--mut);font-size:.85rem;text-align:center}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 0 28px rgba(37,211,102,.6);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}.fab svg{width:30px;height:30px;fill:#fff}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(max-width:920px){.g3{grid-template-columns:1fr 1fr}.g4{grid-template-columns:1fr 1fr}.hero-in,.cg{grid-template-columns:1fr}.art{height:300px}.tl{grid-template-columns:1fr;gap:26px}.tl::before{display:none}.st{display:grid;grid-template-columns:54px 1fr;text-align:left;gap:0 16px}.st::before{margin:0;grid-row:span 2}}
+@media(max-width:820px){.burger{display:block}.links{position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(5,5,10,.97);border-bottom:1px solid var(--line);padding:8px 22px 20px;display:none}.links.open{display:flex}.links a{padding:13px 0;border-bottom:1px solid var(--line)}.links a.btn{margin-top:14px;border:0}}
+@media(max-width:600px){.g3,.g4{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:22px}section{padding:64px 0}.hero{padding-top:56px}.pill{gap:10px;padding:10px 16px;font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2BD6"/><stop offset=".35" stop-color="#7B2FF7"/><stop offset=".7" stop-color="#2F5BFF"/><stop offset="1" stop-color="#00E5FF"/></linearGradient><linearGradient id="lo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9A3C"/><stop offset="1" stop-color="#FF2BD6"/></linearGradient></defs></svg>
+
+<header><div class="wrap nav">
+<a href="#home" class="logo" aria-label="Pevlix home"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 12h26c10 0 16 6 16 14s-6 14-16 14H26v16H12z" fill="url(#lg)"/><path d="M12 12h26c4 0 7 1 9 3H12z" fill="url(#lo)"/></svg><span>Pevli<span class="gt">x</span></span></a>
+<button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav class="links" id="menu" aria-label="Main">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Pevlix</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+<a href="#contact" class="btn sm">Get a Free Quote</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-in">
+<div>
+<h1>We Build Websites That <span class="gt">Grow Your Business</span></h1>
+<p>Fast, scalable, conversion-focused websites built for businesses that want more customers, more sales and room to scale.</p>
+<a href="#contact" class="btn">Start Your Project</a><br>
+<div class="pill" aria-label="Build, Grow, Scale">Build <i></i><span>Grow</span> <i></i> Scale</div>
+</div>
+<div class="art" aria-hidden="true">
+<span class="px" style="top:12%;left:14%;background:#7B2FF7"></span><span class="px" style="top:22%;left:26%;background:#00E5FF;animation-delay:-1s"></span><span class="px" style="top:34%;left:8%;background:#2F5BFF;width:14px;height:14px;animation-delay:-2s"></span><span class="px" style="top:8%;right:20%;background:#FF2BD6;width:14px;height:14px;animation-delay:-3s"></span>
+<svg class="mark" viewBox="0 0 64 64"><path d="M12 10h28c11 0 18 6 18 15s-7 15-18 15H27v18H12z" fill="url(#lg)"/><path d="M12 10h28c5 0 9 1 12 4H12z" fill="url(#lo)"/></svg>
+<svg class="cur" viewBox="0 0 24 24"><path d="M4 2l16 9-7 2 5 8-3 2-5-8-5 5z" fill="#fff"/></svg>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+<div class="hd rv"><h2>Everything your website needs, <span class="gt">built in one place</span></h2><p>From a single landing page to a full web app, we design, develop and support it.</p></div>
+<div class="grid g3">
+<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div><h3>Custom Website Development</h3><p>Tailor-made sites built around your brand, goals and customers, with clean code that loads fast.</p></article>
+<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.5a1 1 0 001 .8h8.7a1 1 0 001-.8L20 7H6"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></div><h3>E-commerce Websites</h3><p>Online stores with smooth checkout, secure payments and product management you can run yourself.</p></article>
+<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M7 9h5M7 13h9"/></svg></div><h3>Web App Development</h3><p>Dashboards, portals and booking systems that turn manual work into simple online tools.</p></article>
+<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .8-5.3 4.8 1.6 7.2L12 18l-6.3 3.8 1.6-7.2L2 9.8 9 9z"/></svg></div><h3>Landing Pages</h3><p>Focused single pages designed to turn ad clicks and campaign visitors into enquiries and sales.</p></article>
+<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7M21 4v5h-5"/></svg></div><h3>Website Redesign</h3><p>Give an outdated site a modern look, better speed and a layout that guides visitors to act.</p></article>
+<article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 005 5L21 17l-4 4-5.7-5.7a4 4 0 01-5-5L3 7l4-4z"/></svg></div><h3>Maintenance &amp; Support</h3><p>Updates, backups, security checks and quick fixes, so your site stays online and up to date.</p></article>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<div class="hd rv"><h2>Why businesses choose <span class="gt">Pevlix</span></h2><p>Simple pricing, quick delivery and a team that answers when you need it.</p></div>
+<div class="grid g4">
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Fast delivery</h3><p>Clear timelines and weekly progress updates. Most sites launch in weeks, not months.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Mobile-first design</h3><p>Every page is designed for phones first, then scaled up, so it works on every screen.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 4h12M6 9h12M9 4c6 0 6 9 0 9H6l8 7"/></svg></div><h3>Affordable pricing</h3><p>Fair, upfront quotes with no hidden fees. You know the cost before we start.</p></div>
+<div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v5H4zM17 14h3v5h-3zM20 19c0 2-2 3-5 3"/></svg></div><h3>24/7 support</h3><p>Message us any time. We respond fast and fix urgent issues without delay.</p></div>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<div class="hd rv"><h2>From idea to launch in <span class="gt">five steps</span></h2></div>
+<div class="tl">
+<div class="st rv"><h3>Discover</h3><p>We learn your business, goals and audience.</p></div>
+<div class="st rv"><h3>Design</h3><p>You approve layouts and visuals before we code.</p></div>
+<div class="st rv"><h3>Develop</h3><p>We build a fast, responsive, secure site.</p></div>
+<div class="st rv"><h3>Launch</h3><p>We test everything, then take it live.</p></div>
+<div class="st rv"><h3>Grow</h3><p>We support and improve it as you scale.</p></div>
+</div></div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="hd rv" style="margin-inline:auto;text-align:center"><h2>Clients who <span class="gt">grew with us</span></h2></div>
+<div class="car rv" aria-roledescription="carousel" aria-label="Client testimonials">
+<div class="trk" id="trk">
+<div class="slide"><div class="card tc"><div class="av" aria-hidden="true">R</div><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Pevlix rebuilt our store in three weeks. Orders from mobile went up and the site finally feels fast.”</blockquote><b>Rohit Sharma</b><small>Owner, Sharma Handicrafts</small></div></div>
+<div class="slide"><div class="card tc"><div class="av" aria-hidden="true">A</div><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Clear communication from day one. Our landing page now brings in enquiries every single day.”</blockquote><b>Ananya Gupta</b><small>Founder, BrightPath Academy</small></div></div>
+<div class="slide"><div class="card tc"><div class="av" aria-hidden="true">V</div><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Affordable, on time, and they still help us after launch. Support really is there whenever we need it.”</blockquote><b>Vikram Singh</b><small>Director, Singh Logistics</small></div></div>
+</div>
+<div class="cc"><button id="prev" aria-label="Previous testimonial">‹</button><div class="dots" id="dots"></div><button id="next" aria-label="Next testimonial">›</button></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="hd rv" style="margin-inline:auto;text-align:center"><h2>Questions? <span class="gt">Answered.</span></h2></div>
+<div class="faq">
+<details class="rv"><summary>How long does a website take?</summary><p>A landing page usually takes 1–2 weeks. A full business or e-commerce site takes 3–6 weeks, depending on pages and features.</p></details>
+<details class="rv"><summary>How much does it cost?</summary><p>Every project is different. Share your needs and budget in the form below and we will send a clear, fixed quote.</p></details>
+<details class="rv"><summary>Will my website work on mobile?</summary><p>Yes. Every site we build is mobile-first and tested on phones, tablets and desktops.</p></details>
+<details class="rv"><summary>Can you redesign my existing website?</summary><p>Yes. We keep what works, improve the design and speed, and move your content across safely.</p></details>
+<details class="rv"><summary>Do you offer support after launch?</summary><p>Yes. Our maintenance plans cover updates, backups, security and quick fixes.</p></details>
+</div></div></section>
+
+<section><div class="wrap"><div class="cta rv">
+<h2>Ready to <span class="gt">Build, Grow &amp; Scale</span> Your Business?</h2>
+<p>Tell us about your project. We will reply within 24 hours with ideas and a quote.</p>
+<a href="#contact" class="btn">Get Your Free Quote</a></div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="hd rv"><h2>Let’s build <span class="gt">something great</span></h2><p>Fill in the form or reach us directly. We reply within 24 hours.</p></div>
+<div class="cg">
+<div class="ci rv">
+<a class="row" href="mailto:thepevlix@gmail.com"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small>thepevlix@gmail.com</span></a>
+<a class="row" href="tel:+917060817831"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><small>Phone</small>+91 70608 17831</span></a>
+<div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><small>Address</small>Agra, Uttar Pradesh, India</span></div>
+<a class="btn wa" href="https://wa.me/917060817831?text=Hi%20Pevlix%2C%20I%27d%20like%20a%20website%20quote." target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
+<form class="card rv" id="form" novalidate>
+<div class="f"><label for="n">Name</label><input id="n" name="name" autocomplete="name" required><span class="err" id="e-n"></span></div>
+<div class="f"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required><span class="err" id="e-e"></span></div>
+<div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required><span class="err" id="e-p"></span></div>
+<div class="f"><label for="s">Service</label><select id="s" name="service" required><option value="">Select a service</option><option>Custom Website</option><option>E-commerce Website</option><option>Web App</option><option>Landing Page</option><option>Website Redesign</option><option>Maintenance &amp; Support</option></select><span class="err" id="e-s"></span></div>
+<div class="f w"><label for="b">Budget</label><select id="b" name="budget" required><option value="">Select a budget</option><option>Under ₹15,000</option><option>₹15,000 – ₹40,000</option><option>₹40,000 – ₹1,00,000</option><option>₹1,00,000+</option></select><span class="err" id="e-b"></span></div>
+<div class="f w"><label for="m">Message</label><textarea id="m" name="message" required></textarea><span class="err" id="e-m"></span></div>
+<div class="f w"><button class="btn" type="submit">Send Message</button></div>
+<div class="ok" id="ok" role="status">Thanks! Your email app is opening with your message. You can also reach us on WhatsApp.</div>
+</form></div></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fg"><div><a href="#home" class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 12h26c10 0 16 6 16 14s-6 14-16 14H26v16H12z" fill="url(#lg)"/></svg><span>Pevli<span class="gt">x</span></span></a><p style="margin-top:14px">Pevlix is a website development company in Agra. We build fast, scalable websites that grow your business.</p></div>
+<nav aria-label="Footer"><a href="#services">Services</a><a href="#why">Why Pevlix</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div>
+<div class="cp">© <span id="yr">2026</span> Pevlix. All rights reserved.</div>
+</div></footer>
+
+<a class="fab" href="https://wa.me/917060817831" target="_blank" rel="noopener" aria-label="Chat with Pevlix on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 .9-2.300c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2 1.300 2.300 1.400.3.100.5.100.6-.1l.9-1.100c.2-.3.4-.2.6-.1l1.900.9c.3.100.5.200.5.300.1.200.1.700-.2 1.300z"/></svg></a>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var bg=$('.burger'),mn=$('#menu');
+bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+$('#yr').textContent=new Date().getFullYear();
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)})}else els.forEach(function(el){el.classList.add('in')});
+var bl=document.querySelectorAll('.blob'),tk=false;
+addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){var y=scrollY;bl.forEach(function(b,i){b.style.transform='translateY('+(y*(.06+i*.04))+'px)'});tk=false})},{passive:true});
+var trk=$('#trk'),n=trk.children.length,i=0,dots=$('#dots'),timer;
+for(var k=0;k<n;k++){(function(k){var d=document.createElement('button');d.setAttribute('aria-label','Go to testimonial '+(k+1));d.onclick=function(){go(k)};dots.appendChild(d)})(k)}
+function go(x){i=(x+n)%n;trk.style.transform='translateX(-'+i*100+'%)';[].forEach.call(dots.children,function(d,j){d.setAttribute('aria-current',j===i)});clearInterval(timer);timer=setInterval(function(){go(i+1)},6000)}
+$('#prev').onclick=function(){go(i-1)};$('#next').onclick=function(){go(i+1)};go(0);
+var f=$('#form'),rules={n:function(v){return v.trim().length>=2||'Enter your name.'},e:function(v){return/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)||'Enter a valid email address.'},p:function(v){return/^\+?[\d\s-]{10,15}$/.test(v.trim())||'Enter a valid phone number (10 digits or more).'},s:function(v){return!!v||'Choose a service.'},b:function(v){return!!v||'Choose a budget range.'},m:function(v){return v.trim().length>=10||'Tell us a little more (at least 10 characters).'}};
+function chk(id){var el=$('#'+id),r=rules[id](el.value),er=$('#e-'+id);if(r===true){el.removeAttribute('aria-invalid');er.textContent='';return true}el.setAttribute('aria-invalid','true');el.setAttribute('aria-describedby','e-'+id);er.textContent=r;return false}
+Object.keys(rules).forEach(function(id){$('#'+id).addEventListener('blur',function(){chk(id)});$('#'+id).addEventListener('input',function(){if(this.getAttribute('aria-invalid'))chk(id)})});
+f.addEventListener('submit',function(ev){ev.preventDefault();var bad=null;Object.keys(rules).forEach(function(id){if(!chk(id)&&!bad)bad=id});if(bad){$('#'+bad).focus();return}
+var v=function(id){return $('#'+id).value.trim()};
+var body='Name: '+v('n')+'\nEmail: '+v('e')+'\nPhone: '+v('p')+'\nService: '+v('s')+'\nBudget: '+v('b')+'\n\n'+v('m');
+$('#ok').style.display='block';
+location.href='mailto:thepevlix@gmail.com?subject='+encodeURIComponent('Website enquiry: '+v('s'))+'&body='+encodeURIComponent(body);f.reset()});
+})();
+</script>
+</body>
+</html>
